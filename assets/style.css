@@ -1,0 +1,273 @@
+/* Enterprise Retail Analytics Theme — Light Canvas, Navy Sidebar, Blue & Violet Accents */
+:root {
+    --bg-canvas: #F8FAFC;
+    --bg-card: #FFFFFF;
+    --bg-navy: #0F172A;
+    --bg-navy-elevated: #1E293B;
+    --border-subtle: #E2E8F0;
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+    --accent-blue: #2563EB;
+    --accent-violet: #7C3AED;
+    --accent-soft: #EFF6FF;
+    --status-success: #059669;
+    --status-success-bg: #ECFDF5;
+    --status-warning: #D97706;
+    --status-warning-bg: #FFFBEB;
+    --status-danger: #DC2626;
+    --status-danger-bg: #FEF2F2;
+    --status-neutral: #475569;
+    --status-neutral-bg: #F1F5F9;
+}
+
+.stApp {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2.75rem;
+    max-width: 1400px;
+}
+
+/* Navy Enterprise Sidebar */
+[data-testid="stSidebar"] {
+    background-color: var(--bg-navy);
+    border-right: 1px solid #1E293B;
+}
+
+[data-testid="stSidebar"] .block-container {
+    padding-top: 1.4rem;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] div[data-testid="stMarkdownContainer"] {
+    color: #E2E8F0;
+}
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: #94A3B8;
+}
+
+[data-testid="stSidebar"] code {
+    background-color: #1E293B;
+    color: #93C5FD;
+    padding: 0.12rem 0.35rem;
+    border-radius: 4px;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #1E293B;
+}
+
+/* Sidebar Brand Block */
+.brand-box {
+    padding: 0.25rem 0 1rem 0;
+    margin-bottom: 0.85rem;
+    border-bottom: 1px solid #1E293B;
+}
+
+.brand-title {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #FFFFFF !important;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.brand-caption {
+    font-size: 0.76rem;
+    color: #94A3B8 !important;
+    margin: 0.2rem 0 0 0;
+}
+
+/* Page Header */
+.page-header {
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.page-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.025em;
+    margin: 0 0 0.28rem 0;
+}
+
+.page-subtitle {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    margin: 0;
+    line-height: 1.45;
+}
+
+/* Section Header */
+.section-header {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 1.4rem 0 0.8rem 0;
+    letter-spacing: -0.015em;
+}
+
+/* Modern KPI Card with subtle Blue/Violet top accent */
+.kpi-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-top: 3px solid var(--accent-blue);
+    border-radius: 10px;
+    padding: 1.05rem 1.15rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    height: 100%;
+}
+
+.kpi-label {
+    font-size: 0.73rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.055em;
+    color: var(--text-muted);
+    margin-bottom: 0.45rem;
+}
+
+.kpi-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-bottom: 0.35rem;
+    word-break: break-word;
+}
+
+.kpi-delta {
+    font-size: 0.79rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.kpi-delta.positive {
+    color: var(--status-success);
+}
+
+.kpi-delta.negative {
+    color: var(--status-danger);
+}
+
+.kpi-delta.warning {
+    color: var(--status-warning);
+}
+
+/* Status Pill Badges */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.68rem;
+    border-radius: 9999px;
+    font-size: 0.77rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.status-badge.success {
+    background-color: var(--status-success-bg);
+    color: var(--status-success);
+    border: 1px solid #A7F3D0;
+}
+
+.status-badge.danger {
+    background-color: var(--status-danger-bg);
+    color: var(--status-danger);
+    border: 1px solid #FECACA;
+}
+
+.status-badge.warning {
+    background-color: var(--status-warning-bg);
+    color: var(--status-warning);
+    border: 1px solid #FDE68A;
+}
+
+.status-badge.neutral {
+    background-color: var(--status-neutral-bg);
+    color: var(--status-neutral);
+    border: 1px solid var(--border-subtle);
+}
+
+.status-badge.info {
+    background-color: #EEF2FF;
+    color: var(--accent-violet);
+    border: 1px solid #DDD6FE;
+}
+
+/* Alert / Insight Card */
+.insight-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid var(--accent-blue);
+    border-radius: 10px;
+    padding: 0.95rem 1.1rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.insight-card.success {
+    border-left-color: var(--status-success);
+}
+
+.insight-card.danger {
+    border-left-color: var(--status-danger);
+}
+
+.insight-card.warning {
+    border-left-color: var(--accent-violet);
+}
+
+.insight-title {
+    font-size: 0.91rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.insight-body {
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Analytical Caution Banner */
+.caution-banner {
+    background-color: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    font-size: 0.84rem;
+    color: #92400E;
+    line-height: 1.45;
+    margin: 0.75rem 0 1rem 0;
+}
+
+/* Buttons with Blue / Violet accents */
+.stButton > button[kind="primary"],
+.stDownloadButton > button[kind="primary"] {
+    background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-violet) 100%);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
